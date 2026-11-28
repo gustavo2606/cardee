@@ -8,7 +8,7 @@ body {
     border: 1px solid #d3d3d3;
     background-color: #fffbfb;
     border-radius: 12px;
-    width: 300px;
+    width: 200px;
     padding: 16px;
     box-shadow: 0px 0 10px #d3d3d3;
     margin-top: 100px;
@@ -19,22 +19,22 @@ body {
 
 
 .banner01 {
-    width: 300px;
+    width: 200px;
     height: 150px;
     border-radius: 8px;
 
 }
 
 .txtdesigne {
-    background-color: #f1c4fa;
-    color: #651365;
-    font-size: 14px;
-    border-radius: 50px;
+    background-color: #aaaaaa;
+    color: #000000;
+    font-size: 15px;
+    border-radius: 60px;
     font-family: Arial;
     text-align: center;
-    width: 70px;
-    padding-top: 5px;
-    padding-bottom: 5px;
+    width: 150px;
+    padding-top: 10px;
+    padding-bottom: 10px;
      align-self: center;
     margin :auto;
 }
